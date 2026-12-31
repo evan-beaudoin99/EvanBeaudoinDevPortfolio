@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects · Evan Beaudoin</title>
+  <meta name="description" content="Six hardware + software projects by Evan Beaudoin: Tony the ESP32-S3 AI assistant, a neural-network resistor sorter, a 3D-printed keypad safe, a networked LED matrix clock, a Bluetooth speaker and an autonomous robot.">
+  <meta name="theme-color" content="#0a0a0b">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./src/fonts/archivo-wdth.woff2" as="font" type="font/woff2" crossorigin>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Evan Beaudoin">
+  <meta property="og:title" content="Projects · Evan Beaudoin">
+  <meta property="og:description" content="Tony the AI desk assistant, a resistor-sorting machine, a 3D-printed safe, a classroom LED clock, a Bluetooth speaker and an autonomous robot. Status shown honestly.">
+  <meta property="og:url" content="%VITE_SITE_URL%/projects.html">
+  <meta property="og:image" content="%VITE_SITE_URL%/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Evan Beaudoin. Software that runs on real hardware.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="%VITE_SITE_URL%/projects.html">
+  <script type="module" src="./src/pages/projects.ts"></script>
+</head>
+<body>
+<!-- @nav -->
+<main id="main" class="projects" tabindex="-1">
+
+  <section class="sec page-head" aria-labelledby="page-h">
+    <div class="wrap">
+      <header class="sec-head" data-node></header>
+      <h1 id="page-h">Projects</h1>
+    </div>
+  </section>
+
+  <!-- Tony -->
+  <article class="sec proj" id="tony" aria-labelledby="tony-h">
+    <div class="wrap">
+      <header class="sec-head proj-head">
+        <div class="gauge" data-node data-charge="75" style="--charge:75">
+          <span class="gauge-track" aria-hidden="true"><span class="gauge-fill"></span><span class="gauge-tick" style="left:25%"></span><span class="gauge-tick" style="left:50%"></span><span class="gauge-tick" style="left:75%"></span></span>
+          <span class="gauge-read" aria-hidden="true">75%</span>
+          <span class="gauge-state">In progress</span>
+          <span class="sr-only">75% complete</span>
+        </div>
+        <div class="proj-title"><h2 id="tony-h">Tony</h2><p class="label">2026 · Desktop AI assistant</p></div>
+        <p class="proj-sum">Alexa with attitude.</p>
+      </header>
+
+      <div class="proj-grid tony-grid">
+        <div class="tony-side">
+          <figure class="tony" style="margin:0">
+            <div class="tony-stage">
+              <svg viewBox="0 0 400 540" role="img" aria-labelledby="tony-svg-t">
+                <title id="tony-svg-t">Tony: a 3D-printed desktop robot whose screen shows taxi-yellow eyes, white eyebrows and a smirk. He wears a black fedora with a red band, a pinstripe suit and a red bowtie.</title>
+                <defs>
+                  <pattern id="tony-pin" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#17171a" /><rect width="1" height="12" fill="#232327" /></pattern>
+                  <pattern id="tony-layers" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="3" fill="#1d1d21" /><rect y="2" width="4" height="1" fill="#19191c" /></pattern>
+                </defs>
+
+                <g id="tony-suit">
+                  <path d="M0 540V486C8 456 44 440 104 430L168 404H232L296 430C356 440 392 456 400 486V540Z" fill="url(#tony-pin)" />
+                  <path d="M164 404L200 486L236 404Z" fill="#e6e6e6" />
+                  <path d="M166 404L120 428L142 448L126 460L194 540H200V486Z" fill="#101012" stroke="#2c2c31" stroke-width="1.5" stroke-linejoin="round" />
+                  <path d="M234 404L280 428L258 448L274 460L206 540H200V486Z" fill="#101012" stroke="#2c2c31" stroke-width="1.5" stroke-linejoin="round" />
+                  <path d="M276 490H336" stroke="#2c2c31" stroke-width="2" />
+                  <path d="M284 490L294 474L302 486L312 472L324 490Z" fill="#c1121f" />
+                </g>
+
+                <g id="tony-body">
+                  <rect x="34" y="124" width="332" height="282" rx="16" fill="url(#tony-layers)" stroke="#2a2a2e" stroke-width="2" />
+                  <rect x="45" y="138" width="310" height="238" rx="4" fill="#0b0b0d" stroke="#2a2a2e" />
+                  <g fill="#1d1d21" stroke="#34343a" stroke-width="1.5">
+                    <circle cx="50.5" cy="143.5" r="3" /><circle cx="349.5" cy="143.5" r="3" /><circle cx="50.5" cy="370.5" r="3" /><circle cx="349.5" cy="370.5" r="3" />
+                  </g>
+                  <rect id="tony-screen" x="55" y="148" width="290" height="217.5" fill="#000" />
+                  <g transform="translate(55 148) scale(0.90625)" font-family="Arial, Helvetica, sans-serif">
+                    <text x="10" y="21" fill="#ffcc00" font-size="15" font-weight="700" dominant-baseline="middle">TONY</text>
+                    <circle cx="72.5" cy="20.5" r="5.5" fill="#3cdc5a" />
+                    <g fill="#6e6e6e">
+                      <rect x="211" y="15" width="26" height="14" rx="3" /><rect x="219" y="12" width="10" height="4" />
+                      <circle cx="224.5" cy="22.5" r="5.5" fill="#000" /><circle cx="224.5" cy="22.5" r="3.5" />
+                    </g>
+                    <text x="282" y="21" fill="#aaa" font-size="13" text-anchor="end" dominant-baseline="middle">USB</text>
+                    <g fill="none" stroke="#3cdc5a" stroke-width="2">
+                      <path d="M289.6 17.6A14 14 0 0 1 309.4 17.6" /><path d="M293.1 21.1A9 9 0 0 1 305.9 21.1" />
+                    </g>
+                    <circle cx="299.5" cy="26.5" r="2.5" fill="#3cdc5a" />
+                    <g id="tony-face" transform="translate(0 40) scale(2.5)">
+                      <rect x="22" y="15" width="34" height="34" rx="12" fill="#ffcc00" />
+                      <rect x="72" y="15" width="34" height="34" rx="12" fill="#ffcc00" />
+                      <path d="M24.7 10.5H53.3M74.7 10.5H103.3" stroke="#ebebeb" stroke-width="2.8" stroke-linecap="round" />
+                      <path d="M57 56.5Q64 58 71 55" stroke="#ffcc00" stroke-width="2" fill="none" />
+                    </g>
+                    <text id="tony-caption" x="160" y="221" fill="#aaa" font-size="15" text-anchor="middle" dominant-baseline="middle"></text>
+                  </g>
+                  <circle cx="200" cy="391" r="6" fill="#050506" stroke="#2f2f34" stroke-width="2" />
+                  <circle cx="200" cy="391" r="2" fill="#1f2a3a" />
+                  <circle cx="218" cy="391" r="2" fill="#3a1114" />
+                </g>
+
+                <g id="tony-bow">
+                  <path d="M200 424L166 406Q158 424 166 442Z" fill="#c1121f" />
+                  <path d="M200 424L234 406Q242 424 234 442Z" fill="#c1121f" />
+                  <path d="M177 414Q173 424 177 434M223 414Q227 424 223 434" stroke="#8f0d16" stroke-width="2" fill="none" />
+                  <rect x="192" y="413" width="16" height="22" rx="3" fill="#a10f1a" />
+                </g>
+
+                <g id="tony-hat">
+                  <path d="M100 126C102 92 106 62 118 46C142 32 172 42 200 36C228 42 258 32 282 46C294 62 298 92 300 126Z" fill="#17171a" stroke="#2a2a2e" stroke-width="2" />
+                  <path d="M200 38C195 54 195 70 200 86" stroke="#0c0c0e" stroke-width="3" fill="none" />
+                  <path d="M101 104C160 112 240 112 299 104L300 124C240 132 160 132 100 124Z" fill="#c1121f" />
+                  <path d="M24 130C60 112 340 112 376 130C380 140 368 146 352 144C260 132 140 132 48 144C32 146 20 140 24 130Z" fill="#111113" stroke="#2a2a2e" stroke-width="2" />
+                </g>
+              </svg>
+            </div>
+            <p class="tony-hint">Hover or tap: Hat&nbsp;<span class="bar" aria-hidden="true">|</span> Brows&nbsp;<span class="bar" aria-hidden="true">|</span> Eyes&nbsp;<span class="bar" aria-hidden="true">|</span> Mouth&nbsp;<span class="bar" aria-hidden="true">|</span> Bowtie.</p>
+            <p class="sr-only" id="tony-said" aria-live="polite"></p>
+            <blockquote class="tony-quote">
+              <p>"Ay, it's 57 and sunny out there. Beautiful day. Go touch some grass, will ya?"</p>
+              <cite>Tony, asked about the weather</cite>
+            </blockquote>
+          </figure>
+          <figure class="tony-enclosure">
+            <figcaption class="label">Future 3D enclosure · Design in progress</figcaption>
+            <img src="./img/tony-future-enclosure.jpg" alt="3D render of Tony’s gray enclosure with a fedora, screen, and red bow tie" width="353" height="282" loading="lazy" decoding="async">
+          </figure>
+        </div>
+
+        <div class="proj-text">
+          <div class="proj-description">
+            <p class="label">Description</p>
+            <p>I built Tony whilst working as the IT teacher at ABA STEM. After seeing a lot of inspiration on YouTube from other AI assistant projects, I decided to build my own assistant, but with a twist. I enjoy Italian/New York mafia-style films and literature, so I decided to build my personal AI assistant based on this interest.</p>
+            <p>Tony is also quite different from other AI assistants, as he is equipped with a camera, so he can actually see his environment. He can see whether you're happy or sad, and if you've been doomscrolling for a couple of hours, Tony will mention it and keep you awake.</p>
+          </div>
+          <div class="proj-block">
+            <p class="label">Features</p>
+            <ul class="ticks kv">
+              <li><strong>Talks</strong> Wake word "Tony".</li>
+              <li><strong>Sees</strong> Camera on demand.</li>
+              <li><strong>Helps</strong> Weather&nbsp;<span class="bar" aria-hidden="true">|</span> Timers&nbsp;<span class="bar" aria-hidden="true">|</span> Look-ups.</li>
+            </ul>
+          </div>
+
+          <div class="proj-block">
+            <h3>Stack</h3>
+            <ul class="ticks kv">
+              <li><strong>Body</strong> ESP32-S3&nbsp;<span class="bar" aria-hidden="true">|</span> C++&nbsp;<span class="bar" aria-hidden="true">|</span> PlatformIO.</li>
+              <li><strong>Brain</strong> Python&nbsp;<span class="bar" aria-hidden="true">|</span> FastAPI&nbsp;<span class="bar" aria-hidden="true">|</span> asyncio.</li>
+              <li><strong>Ears</strong> faster-whisper speech-to-text.</li>
+              <li><strong>Mind</strong> Claude Haiku 4.5.</li>
+              <li><strong>Voice</strong> Streamed sentence by sentence.</li>
+            </ul>
+          </div>
+
+          <div class="proj-block">
+            <h3>Hardware</h3>
+            <ul class="parts">
+              <li><span>MCU</span><span>ESP32-S3 N16R8&nbsp;<span class="bar" aria-hidden="true">|</span> OV3660 camera.</span></li>
+              <li><span>Face</span><span>2" ST7789 TFT&nbsp;<span class="bar" aria-hidden="true">|</span> 240×320.</span></li>
+              <li><span>Ears</span><span>INMP441 I2S microphone.</span></li>
+              <li><span>Voice</span><span>MAX98357A amp&nbsp;<span class="bar" aria-hidden="true">|</span> 8 Ω 1 W speaker.</span></li>
+              <li><span>Power</span><span>2× 18650&nbsp;<span class="bar" aria-hidden="true">|</span> IP5306 USB-C charging.</span></li>
+            </ul>
+          </div>
+
+          <div class="btns">
+            <a class="btn btn-primary" href="https://github.com/evan-beaudoin99/Tony-AI-Assistant" rel="noopener">Source <span class="arr" aria-hidden="true">↗</span></a>
+            <a class="btn" href="https://www.instagram.com/reel/DfXLqo7CVSD/" rel="noopener">Reel <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="ig-embed">
+          <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DfXLqo7CVSD/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14">
+            <a class="link" href="https://www.instagram.com/reel/DfXLqo7CVSD/" rel="noopener">Tony reel on Instagram ↗</a>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Resistor Sorting Machine -->
+  <article class="sec proj" id="resistor-sorter" aria-labelledby="rs-h">
+    <div class="wrap">
+      <header class="sec-head proj-head">
+        <div class="gauge" data-node data-charge="35" style="--charge:35">
+          <span class="gauge-track" aria-hidden="true"><span class="gauge-fill"></span><span class="gauge-tick" style="left:25%"></span><span class="gauge-tick" style="left:50%"></span><span class="gauge-tick" style="left:75%"></span></span>
+          <span class="gauge-read" aria-hidden="true">35%</span>
+          <span class="gauge-state">Early stage</span>
+          <span class="sr-only">35% complete</span>
+        </div>
+        <div class="proj-title"><h2 id="rs-h">Resistor Sorting Machine</h2><p class="label">2026 · Computer vision</p></div>
+        <p class="proj-sum">A computer vision prototype that identifies resistors by their colour bands.</p>
+      </header>
+      <div class="proj-grid pair">
+        <figure class="photo">
+          <div class="photo-ph"><b>Photo placeholder</b><span>Save the resistor sorter photo as<br>public/img/resistor-sorter.jpg</span></div>
+          <img src="./img/resistor-sorter.jpg" alt="CAD model of the resistor sorter: a funnel above an OLED panel and an orange chute that feeds a curved row of sorting cups" loading="lazy" decoding="async" width="859" height="730">
+        </figure>
+        <div class="proj-text">
+          <div class="proj-description">
+            <p class="label">Description</p>
+            <p>When I taught computer engineering in Albania, students built circuits by hand. After class, loose resistors ended up in a shared pile, and I sorted them by hand so students could find the values they needed for the next build.</p>
+            <p>I built a prototype to identify common resistor values. When an infrared sensor detects a resistor, a Raspberry Pi Camera Module 3 takes a photo. The Raspberry Pi 5 then uses an open-source neural network to identify the resistance from the colour bands.</p>
+            <p>TODO: Finish the sorting mechanism and test the full machine.</p>
+          </div>
+          <div class="proj-block">
+            <p class="label">Plan</p>
+            <ul class="ticks kv">
+              <li><strong>Compute</strong> Raspberry Pi 5.</li>
+              <li><strong>Camera</strong> Camera Module 3.</li>
+              <li><strong>Vision</strong> Neural network reads the value.</li>
+            </ul>
+          </div>
+          <div class="proj-block">
+            <h3>CAD</h3>
+            <ul class="parts">
+              <li><span>Feed</span><span>Tower and chute.</span></li>
+              <li><span>Sort</span><span>Gate paddle&nbsp;<span class="bar" aria-hidden="true">|</span> Six cups.</span></li>
+              <li><span>Readout</span><span>OLED holder.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Turret, commented out for now
+  <article class="sec proj" id="turret" aria-labelledby="turret-h">
+    <div class="wrap">
+      <header class="sec-head proj-head">
+        <div class="gauge" data-node data-charge="100" style="--charge:100">
+          <span class="gauge-track" aria-hidden="true"><span class="gauge-fill"></span><span class="gauge-tick" style="left:25%"></span><span class="gauge-tick" style="left:50%"></span><span class="gauge-tick" style="left:75%"></span></span>
+          <span class="gauge-read" aria-hidden="true">100%</span>
+          <span class="gauge-state">Complete</span>
+          <span class="sr-only">100% complete</span>
+        </div>
+        <div class="proj-title"><h2 id="turret-h">Bluetooth Joystick Turret</h2><p class="label">2024 · Servo control</p></div>
+        <p class="proj-sum">A joystick-controlled demo of Bluetooth and servo motion.</p>
+      </header>
+      <div class="proj-grid">
+        <figure class="photo">
+          <div class="photo-ph"><b>Photo placeholder</b><span>Save the turret photo as<br>public/img/turret.jpg</span></div>
+          <img src="./img/turret.jpg" alt="The Bluetooth joystick turret: two servos aiming a laser" loading="lazy" decoding="async" width="1200" height="900">
+        </figure>
+        <div class="proj-text">
+          <div class="proj-description">
+            <p class="label">Description</p>
+            <p>I built this project to demonstrate wireless control of motion. A Bluetooth-connected joystick controls two servos, moving the mount along two axes.</p>
+          </div>
+          <div class="proj-block">
+            <p class="label">Build</p>
+            <ul class="ticks kv">
+              <li><strong>Aim</strong> Two servos.</li>
+              <li><strong>Control</strong> Joystick.</li>
+              <li><strong>Link</strong> Bluetooth.</li>
+              <li><strong>Payload</strong> Laser.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+  -->
+
+  <!-- Safe -->
+  <article class="sec proj" id="safe" aria-labelledby="safe-h">
+    <div class="wrap">
+      <header class="sec-head proj-head">
+        <div class="gauge" data-node data-charge="100" style="--charge:100">
+          <span class="gauge-track" aria-hidden="true"><span class="gauge-fill"></span><span class="gauge-tick" style="left:25%"></span><span class="gauge-tick" style="left:50%"></span><span class="gauge-tick" style="left:75%"></span></span>
+          <span class="gauge-read" aria-hidden="true">100%</span>
+          <span class="gauge-state">Complete</span>
+          <span class="sr-only">100% complete</span>
+        </div>
+        <div class="proj-title"><h2 id="safe-h">Safe</h2><p class="handmade"><span aria-hidden="true">&lt;/&gt;</span> 100% hand-coded</p><p class="label">2026 · Arduino · 3D printing</p></div>
+        <p class="proj-sum">A 3D-printed keypad safe with a servo-operated latch.</p>
+      </header>
+      <div class="proj-grid">
+        <figure class="photo safe">
+          <img src="./img/safe.jpg" alt="The 3D-printed safe open, with its keypad and a green LED lit" loading="lazy" decoding="async" width="1153" height="744">
+        </figure>
+        <div class="proj-text">
+          <div class="proj-description">
+            <p class="label">Description</p>
+            <p>I built this safe as a final-project demo for my students. An Arduino reads the matrix keypad, controls the latch servo, and drives red and green status LEDs. I designed the enclosure in Fusion 360 and 3D-printed it.</p>
+            <p>TODO: Replace the plastic servo arm with a solenoid latch.</p>
+          </div>
+          <div class="proj-block">
+            <p class="label">Build</p>
+            <ul class="ticks kv">
+              <li><strong>Shell</strong> Fully 3D-printed.</li>
+              <li><strong>Latch</strong> Servo-operated.</li>
+              <li><strong>Input</strong> Keypad&nbsp;<span class="bar" aria-hidden="true">|</span> LED indicators.</li>
+              <li><strong>Brain</strong> Arduino.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- LED Matrix Clock -->
+  <article class="sec proj" id="matrix-clock" aria-labelledby="clock-h">
+    <div class="wrap">
+      <header class="sec-head proj-head">
+        <div class="gauge" data-node data-charge="100" style="--charge:100">
+          <span class="gauge-track" aria-hidden="true"><span class="gauge-fill"></span><span class="gauge-tick" style="left:25%"></span><span class="gauge-tick" style="left:50%"></span><span class="gauge-tick" style="left:75%"></span></span>
+          <span class="gauge-read" aria-hidden="true">100%</span>
+          <span class="gauge-state">In service</span>
+          <span class="sr-only">100% complete</span>
+        </div>
+        <div class="proj-title"><h2 id="clock-h">LED Matrix Clock</h2><p class="handmade"><span aria-hidden="true">&lt;/&gt;</span> 100% hand-coded</p><p class="label">2023 · MicroPython · Grade 11</p></div>
+      </header>
+      <div class="proj-grid gallery">
+        <div class="proj-photos">
+          <figure class="photo wide">
+            <img src="./img/matrix-clock-1.jpg" alt="The LED matrix clock displaying ICS3U in white" loading="lazy" decoding="async" width="1600" height="936">
+          </figure>
+          <figure class="photo wide">
+            <img src="./img/matrix-clock-2.jpg" alt="The LED matrix clock displaying 10:15 in magenta" loading="lazy" decoding="async" width="1600" height="959">
+          </figure>
+        </div>
+        <div class="proj-text">
+          <div class="proj-description">
+            <p class="label">Description</p>
+            <p>For my Grade 11 final project, I built an LED matrix clock in MicroPython and learned to work with limited documentation. At the end of each class period, the clock scrolls a message for that period in a different colour.</p>
+            <p>The clock uses Wi-Fi to sync with a free time API and adjust for daylight saving time. I designed and 3D-printed a case so it could mount on a wall.</p>
+          </div>
+          <div class="proj-block">
+            <p class="label">Build</p>
+            <ul class="ticks kv">
+              <li><strong>Display</strong> Adafruit RGB matrix.</li>
+              <li><strong>Time</strong> Internet sync every few hours.</li>
+              <li><strong>Schedule</strong> End-of-class messages.</li>
+              <li><strong>Colour</strong> Changes every minute.</li>
+            </ul>
+          </div>
+
+          <div class="btns">
+            <a class="btn btn-primary" href="https://github.com/evan-beaudoin99/ICS3U-Final_Project-Clock" rel="noopener">Source <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Autonomous Robot -->
+  <article class="sec proj" id="autonomous-robot" aria-labelledby="robot-h">
+    <div class="wrap">
+      <header class="sec-head proj-head">
+        <div class="gauge" data-node data-charge="100" style="--charge:100">
+          <span class="gauge-track" aria-hidden="true"><span class="gauge-fill"></span><span class="gauge-tick" style="left:25%"></span><span class="gauge-tick" style="left:50%"></span><span class="gauge-tick" style="left:75%"></span></span>
+          <span class="gauge-read" aria-hidden="true">100%</span>
+          <span class="gauge-state">Complete</span>
+          <span class="sr-only">100% complete</span>
+        </div>
+        <div class="proj-title"><h2 id="robot-h">Autonomous Robot</h2><p class="handmade"><span aria-hidden="true">&lt;/&gt;</span> 100% hand-coded</p><p class="label">2020 · micro:bit · Grade 9</p></div>
+      </header>
+      <div class="proj-grid pair">
+        <figure class="photo wide">
+          <img src="./img/autonomous-robot.jpg" alt="The autonomous robot: two yellow wheels, a black taped body, an ultrasonic sensor at the front, a wired-up controller board and a sticky note reading WALL-E" loading="lazy" decoding="async" width="1600" height="900">
+        </figure>
+        <div class="proj-text">
+          <div class="proj-description">
+            <p class="label">Description</p>
+            <p>I built this small robot around a BBC micro:bit. A servo points an ultrasonic sensor left and right, and the robot compares the two distance readings before turning toward the side with more clearance.</p>
+          </div>
+          <div class="proj-block">
+            <p class="label">Algorithm</p>
+            <ol class="flow">
+              <li><strong>Look</strong> left and right.</li>
+              <li><strong>Measure</strong> the distance on each side.</li>
+              <li><strong>Turn</strong> toward the greater distance.</li>
+            </ol>
+          </div>
+          <div class="proj-block">
+            <h3>Hardware</h3>
+            <ul class="parts">
+              <li><span>Brain</span><span>BBC micro:bit.</span></li>
+              <li><span>Eyes</span><span>HC-SR04 ultrasonic sensor.</span></li>
+              <li><span>Neck</span><span>MG90 servo.</span></li>
+              <li><span>Drive</span><span>Cheap yellow motors.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Bluetooth Speaker -->
+  <article class="sec proj" id="bluetooth-speaker" aria-labelledby="speaker-h">
+    <div class="wrap">
+      <header class="sec-head proj-head">
+        <div class="gauge" data-node data-charge="100" style="--charge:100">
+          <span class="gauge-track" aria-hidden="true"><span class="gauge-fill"></span><span class="gauge-tick" style="left:25%"></span><span class="gauge-tick" style="left:50%"></span><span class="gauge-tick" style="left:75%"></span></span>
+          <span class="gauge-read" aria-hidden="true">100%</span>
+          <span class="gauge-state">Complete</span>
+          <span class="sr-only">100% complete</span>
+        </div>
+        <div class="proj-title"><h2 id="speaker-h">Bluetooth Speaker</h2><p class="label">2020 · 3D printing · Grade 9</p></div>
+        <p class="proj-sum">Salvaged computer speakers turned into a rechargeable Bluetooth speaker.</p>
+      </header>
+      <div class="proj-grid gallery pair">
+        <div class="proj-photos">
+          <figure class="photo">
+            <img src="./img/bluetooth-speaker-1.png" alt="The finished Bluetooth speaker: a red 3D-printed case with a grille of round holes and a metal power button on top" loading="lazy" decoding="async" width="1200" height="900">
+          </figure>
+          <figure class="photo">
+            <img src="./img/bluetooth-speaker-2.jpg" alt="The speaker with its back panel off, showing two speaker drivers, two 18650 cells in the 3D-printed battery holder, the hand-soldered wiring and a small circuit board" loading="lazy" decoding="async" width="1200" height="900">
+          </figure>
+        </div>
+        <div class="proj-text">
+          <div class="proj-description">
+            <p class="label">Description</p>
+            <p>I salvaged two speakers from a discarded computer and paired them with a Bluetooth amplifier and rechargeable 18650 batteries. I designed and 3D-printed the enclosure and battery holder, then soldered the wiring by hand.</p>
+          </div>
+          <div class="proj-block">
+            <p class="label">Build</p>
+            <ul class="ticks kv">
+              <li><strong>Case</strong> Designed in Fusion 360&nbsp;<span class="bar" aria-hidden="true">|</span> 3D-printed.</li>
+              <li><strong>Batteries</strong> 3D-printed holder&nbsp;<span class="bar" aria-hidden="true">|</span> Metal coil contacts.</li>
+            </ul>
+          </div>
+          <div class="proj-block">
+            <h3>Hardware</h3>
+            <ul class="parts">
+              <li><span>Audio</span><span>JZ-B5W2 Bluetooth amp&nbsp;<span class="bar" aria-hidden="true">|</span> 2× 5 W.</span></li>
+              <li><span>Speakers</span><span>4 Ω 3 W.</span></li>
+              <li><span>Power</span><span>2× 18650 Li-ion&nbsp;<span class="bar" aria-hidden="true">|</span> USB-C.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Software projects -->
+  <section class="sec" id="software" aria-labelledby="soft-h">
+    <div class="wrap">
+      <header class="sec-head" data-node>
+        <h2 id="soft-h">Software</h2>
+      </header>
+      <div class="soft">
+        <article class="soft-row" id="ski-bindings" aria-labelledby="ski-h">
+          <div>
+            <p class="label">2025 · Web app</p>
+            <h3 id="ski-h">Ski Binding Indemnification Lookup</h3>
+            <p class="handmade"><span aria-hidden="true">&lt;/&gt;</span> 100% hand-coded</p>
+            <p class="soft-sum">During the winter rush at Kunstadt Sports, checking whether a ski binding model was on a manufacturer’s indemnification list meant digging through a shared stack of paper lists. I built a PHP/MySQL web app that lets staff search by model and see matches as they type, cutting lookups from minutes to seconds.</p>
+            <ul class="tags" aria-label="Stack"><li>PHP</li><li>MySQL</li><li>Ajax</li><li>jQuery</li></ul>
+            <p class="xp-link"><a class="link" href="https://github.com/evan-beaudoin99/Indemnified-Bindings-Web-App" rel="noopener" aria-label="GitHub, Ski Binding Indemnification Lookup">GitHub ↗</a></p>
+          </div>
+          <ul class="ticks kv">
+            <li><strong>Data</strong> Binding lists consolidated in a single database.</li>
+            <li><strong>Benefit</strong> Less chance of missing a model in the paperwork.</li>
+            <li><strong>Demo hosting</strong> I ran the app on an old Windows 7 PC using XAMPP and learned to configure port forwarding on my router so others could try it remotely.</li>
+          </ul>
+        </article>
+        <article class="soft-row" id="bbr-website" aria-labelledby="bbrw-h">
+          <div>
+            <p class="label">2025 · Website</p>
+            <h3 id="bbrw-h">Barrhaven Bike Repair Website</h3>
+            <p class="soft-sum">A responsive website where customers can browse services and pricing for my bike repair business.</p>
+            <ul class="tags" aria-label="Stack"><li>React</li><li>JavaScript</li><li>HTML/CSS</li><li>AWS Lambda</li><li>S3</li></ul>
+            <p class="xp-link"><a class="link" href="https://barrhavenrepair.com/" rel="noopener">barrhavenrepair.com ↗</a></p>
+          </div>
+          <ul class="ticks kv">
+            <li><strong>OG Version</strong> Hand-coded&nbsp;<span class="bar" aria-hidden="true">|</span> HTML&nbsp;<span class="bar" aria-hidden="true">|</span> CSS&nbsp;<span class="bar" aria-hidden="true">|</span> <a class="link" href="https://github.com/evan-beaudoin99/Barrhaven-Bike-Repair-Site" rel="noopener" aria-label="GitHub, OG version" style="white-space:nowrap">GitHub ↗</a></li>
+            <li><strong>Now</strong> Revamped the look with AI&nbsp;<span class="bar" aria-hidden="true">|</span> <a class="link" href="https://github.com/evan-beaudoin99/BarrhavenBikeRepairWebsite" rel="noopener" aria-label="GitHub, latest version" style="white-space:nowrap">GitHub ↗</a></li>
+            <li><strong>Hosting</strong> Serverless&nbsp;<span class="bar" aria-hidden="true">|</span> AWS Lambda&nbsp;<span class="bar" aria-hidden="true">|</span> S3 bucket.</li>
+            <li><strong>SEO</strong> react-snap.</li>
+          </ul>
+        </article>
+        <article class="soft-row" id="deadline-bot" aria-labelledby="dead-h">
+          <div>
+            <p class="label">2024 · AI app</p>
+            <h3 id="dead-h">Deadline Bot</h3>
+            <p class="handmade"><span aria-hidden="true">&lt;/&gt;</span> 100% hand-coded</p>
+            <p class="soft-sum">Turns PDF course outlines into weekly email reminders for assignments, quizzes, tests, and exams.</p>
+            <ul class="tags" aria-label="Stack"><li>Python</li><li>Node.js</li><li>MongoDB</li><li>GPT-4.1 API</li><li>JavaScript</li></ul>
+          </div>
+          <ul class="ticks kv">
+            <li><strong>Parse</strong> Extracts deadlines from PDF course outlines using the GPT-4.1 API.</li>
+            <li><strong>Remind</strong> Weekly emails&nbsp;<span class="bar" aria-hidden="true">|</span> Tests&nbsp;<span class="bar" aria-hidden="true">|</span> Quizzes&nbsp;<span class="bar" aria-hidden="true">|</span> Exams&nbsp;<span class="bar" aria-hidden="true">|</span> Assignments.</li>
+            <li><strong>Accounts</strong> Authentication&nbsp;<span class="bar" aria-hidden="true">|</span> Saved data.</li>
+            <li><strong>Result</strong> Fewer missed deadlines.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+<!-- @footer -->
+<script async src="https://www.instagram.com/embed.js"></script>
+</body>
+</html>

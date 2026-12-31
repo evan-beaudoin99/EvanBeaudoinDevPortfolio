@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evan Beaudoin · Portfolio</title>
+  <meta name="description" content="Evan Beaudoin, third-year Computer Science student at Carleton University, Ottawa. Robotics, embedded systems and back-end/data projects.">
+  <meta name="theme-color" content="#0a0a0b">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./src/fonts/archivo-wdth.woff2" as="font" type="font/woff2" crossorigin>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Evan Beaudoin">
+  <meta property="og:title" content="Evan Beaudoin · Portfolio">
+  <meta property="og:description" content="Third-year CS at Carleton. Robotics, embedded systems, back-end and data architecture. Six hardware + software builds.">
+  <meta property="og:url" content="%VITE_SITE_URL%/">
+  <meta property="og:image" content="%VITE_SITE_URL%/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Evan Beaudoin. Software that runs on real hardware.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="%VITE_SITE_URL%/">
+  <script type="module" src="./src/pages/home.ts"></script>
+</head>
+<body>
+<!-- @nav -->
+<main id="main" tabindex="-1">
+
+  <section class="sec hero" aria-labelledby="hero-h">
+    <div class="wrap">
+      <header class="sec-head" data-node>
+        <p class="label">Software engineer</p>
+      </header>
+      <div class="hero-id">
+        <figure class="photo portrait">
+          <img src="./img/portrait.jpg" alt="Portrait of Evan Beaudoin" width="510" height="680">
+        </figure>
+        <h1 id="hero-h" class="hero-name">Evan Beaudoin</h1>
+      </div>
+      <div class="hero-grid">
+        <div>
+          <p class="lede focus">Robotics&nbsp;<span class="bar" aria-hidden="true">|</span> Embedded&nbsp;<span class="bar" aria-hidden="true">|</span> Back&nbsp;end&nbsp;<span class="bar" aria-hidden="true">|</span> Data</p>
+          <div class="btns">
+            <a class="btn btn-primary" href="./projects.html">Projects <span class="arr" aria-hidden="true">→</span></a>
+            <a class="btn" href="./experience.html">Experience <span class="arr" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <dl class="spec">
+          <div><dt>Degree</dt><dd>Computer Science (AI stream)&nbsp;<span class="bar" aria-hidden="true">|</span> Year 3</dd></div>
+          <div><dt>School</dt><dd>Carleton University</dd></div>
+          <div><dt>Based</dt><dd>Ottawa</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="builds-h">
+    <div class="wrap">
+      <header class="sec-head" data-node>
+        <h2 id="builds-h">Builds</h2>
+      </header>
+      <ol class="builds">
+        <li><a class="build-row" href="./projects.html#tony">
+          <span class="b-year">2026</span>
+          <span class="b-name">Tony</span>
+          <span class="b-desc">AI desk assistant&nbsp;<span class="bar" aria-hidden="true">|</span> ESP32-S3&nbsp;<span class="bar" aria-hidden="true">|</span> Python</span>
+          <span class="b-stat wip"><span class="mini" style="--charge:75"></span><span class="pct">75%</span><span class="sr-only"> complete, in progress</span></span>
+        </a></li>
+        <li><a class="build-row" href="./projects.html#resistor-sorter">
+          <span class="b-year">2026</span>
+          <span class="b-name">Resistor Sorting Machine</span>
+          <span class="b-desc">Computer vision&nbsp;<span class="bar" aria-hidden="true">|</span> Raspberry Pi 5</span>
+          <span class="b-stat wip"><span class="mini" style="--charge:35"></span><span class="pct">35%</span><span class="sr-only"> complete, in progress</span></span>
+        </a></li>
+        <!-- Turret, commented out for now
+        <li><a class="build-row" href="./projects.html#turret">
+          <span class="b-year">2024</span>
+          <span class="b-name">Bluetooth Joystick Turret</span>
+          <span class="b-desc">Servos&nbsp;<span class="bar" aria-hidden="true">|</span> Laser&nbsp;<span class="bar" aria-hidden="true">|</span> Bluetooth</span>
+          <span class="b-stat done"><span class="mini" style="--charge:100"></span><span class="pct">100%</span><span class="sr-only"> complete</span></span>
+        </a></li>
+        -->
+        <li><a class="build-row" href="./projects.html#safe">
+          <span class="b-year">2026</span>
+          <span class="b-name">Safe</span>
+          <span class="b-desc">3D-printed&nbsp;<span class="bar" aria-hidden="true">|</span> Keypad&nbsp;<span class="bar" aria-hidden="true">|</span> Arduino</span>
+          <span class="b-stat done"><span class="mini" style="--charge:100"></span><span class="pct">100%</span><span class="sr-only"> complete</span></span>
+        </a></li>
+        <li><a class="build-row" href="./projects.html#matrix-clock">
+          <span class="b-year">2023</span>
+          <span class="b-name">LED Matrix Clock</span>
+          <span class="b-desc">MicroPython&nbsp;<span class="bar" aria-hidden="true">|</span> RGB matrix&nbsp;<span class="bar" aria-hidden="true">|</span> Wi-Fi</span>
+          <span class="b-stat done"><span class="mini" style="--charge:100"></span><span class="pct">100%</span><span class="sr-only"> complete</span></span>
+        </a></li>
+        <li><a class="build-row" href="./projects.html#autonomous-robot">
+          <span class="b-year">2020</span>
+          <span class="b-name">Autonomous Robot</span>
+          <span class="b-desc">micro:bit&nbsp;<span class="bar" aria-hidden="true">|</span> Ultrasonic sensor&nbsp;<span class="bar" aria-hidden="true">|</span> Servo</span>
+          <span class="b-stat done"><span class="mini" style="--charge:100"></span><span class="pct">100%</span><span class="sr-only"> complete</span></span>
+        </a></li>
+        <li><a class="build-row" href="./projects.html#bluetooth-speaker">
+          <span class="b-year">2020</span>
+          <span class="b-name">Bluetooth Speaker</span>
+          <span class="b-desc">3D-printed&nbsp;<span class="bar" aria-hidden="true">|</span> Fusion 360&nbsp;<span class="bar" aria-hidden="true">|</span> Soldering</span>
+          <span class="b-stat done"><span class="mini" style="--charge:100"></span><span class="pct">100%</span><span class="sr-only"> complete</span></span>
+        </a></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="software-h">
+    <div class="wrap">
+      <header class="sec-head" data-node>
+        <h2 id="software-h">Software</h2>
+      </header>
+      <ul class="builds">
+        <li><a class="build-row" href="./projects.html#ski-bindings">
+          <span class="b-year">2025</span>
+          <span class="b-name">Ski Binding Lookup</span>
+          <span class="b-desc">PHP&nbsp;<span class="bar" aria-hidden="true">|</span> MySQL&nbsp;<span class="bar" aria-hidden="true">|</span> Live search</span>
+        </a></li>
+        <li><a class="build-row" href="./projects.html#bbr-website">
+          <span class="b-year">2025</span>
+          <span class="b-name">Barrhaven Bike Repair Website</span>
+          <span class="b-desc">React&nbsp;<span class="bar" aria-hidden="true">|</span> AWS Lambda&nbsp;<span class="bar" aria-hidden="true">|</span> S3</span>
+        </a></li>
+        <li><a class="build-row" href="./projects.html#deadline-bot">
+          <span class="b-year">2024</span>
+          <span class="b-name">Deadline Bot</span>
+          <span class="b-desc">GPT-4.1 API&nbsp;<span class="bar" aria-hidden="true">|</span> Python&nbsp;<span class="bar" aria-hidden="true">|</span> Node.js&nbsp;<span class="bar" aria-hidden="true">|</span> MongoDB</span>
+        </a></li>
+      </ul>
+    </div>
+  </section>
+  <section class="sec" aria-labelledby="bench-h">
+    <div class="wrap">
+      <header class="sec-head" data-node>
+        <h2 id="bench-h">Tony</h2>
+      </header>
+      <div class="bench">
+        <div>
+          <ul class="ticks kv">
+            <li><strong>Talks</strong> Wake word "Hey Tony"&nbsp;<span class="bar" aria-hidden="true">|</span> New York accent.</li>
+            <li><strong>Sees</strong> Camera on demand.</li>
+            <li><strong>Helps</strong> Weather&nbsp;<span class="bar" aria-hidden="true">|</span> Timers&nbsp;<span class="bar" aria-hidden="true">|</span> Look-ups.</li>
+            <li><strong>Body</strong> ESP32-S3&nbsp;<span class="bar" aria-hidden="true">|</span> C++.</li>
+            <li><strong>Brain</strong> Python&nbsp;<span class="bar" aria-hidden="true">|</span> Claude.</li>
+          </ul>
+          <div class="btns">
+            <a class="btn btn-primary" href="./projects.html#tony">Meet Tony <span class="arr" aria-hidden="true">→</span></a>
+            <a class="btn" href="https://www.instagram.com/reel/DfXLqo7CVSD/" rel="noopener">Reel <span class="arr" aria-hidden="true">↗</span></a>
+            <a class="btn" href="https://github.com/evan-beaudoin99/Tony-AI-Assistant" rel="noopener">Source <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <ul class="parts" aria-label="Tony's hardware">
+          <li><span>MCU</span><span>ESP32-S3 N16R8&nbsp;<span class="bar" aria-hidden="true">|</span> OV3660 camera.</span></li>
+          <li><span>Face</span><span>2" ST7789 TFT.</span></li>
+          <li><span>Ears</span><span>INMP441 microphone.</span></li>
+          <li><span>Voice</span><span>MAX98357A amp&nbsp;<span class="bar" aria-hidden="true">|</span> 8 Ω speaker.</span></li>
+          <li><span>Power</span><span>2× 18650&nbsp;<span class="bar" aria-hidden="true">|</span> IP5306.</span></li>
+          <li><span>Body</span><span>3D-printed.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="stack-h">
+    <div class="wrap">
+      <header class="sec-head" data-node>
+        <h2 id="stack-h">Skills</h2>
+      </header>
+      <div class="stack">
+        <div>
+          <p class="label">Programming</p>
+          <ul><li>C&nbsp;<span class="bar" aria-hidden="true">|</span> C++&nbsp;<span class="bar" aria-hidden="true">|</span> C#</li><li>Python</li><li>TypeScript</li><li>JavaScript</li><li>Java</li><li>PHP</li><li>HTML/CSS</li></ul>
+        </div>
+        <div>
+          <p class="label">Web&nbsp;<span class="bar" aria-hidden="true">|</span> Cloud</p>
+          <ul><li>React</li><li>Node.js</li><li>AWS</li></ul>
+        </div>
+        <div>
+          <p class="label">Data&nbsp;<span class="bar" aria-hidden="true">|</span> AI</p>
+          <ul><li>Database architecture</li><li>MySQL</li><li>MongoDB</li><li>Machine learning</li><li>TensorFlow</li><li>PyTorch</li></ul>
+        </div>
+        <div>
+          <p class="label">Tools</p>
+          <ul><li>Git&nbsp;<span class="bar" aria-hidden="true">|</span> GitHub</li><li>Postman</li><li>Linux&nbsp;<span class="bar" aria-hidden="true">|</span> Windows</li><li>Unity</li></ul>
+        </div>
+        <div>
+          <p class="label">Hardware</p>
+          <ul><li>ESP32</li><li>Arduino</li><li>Raspberry Pi</li></ul>
+        </div>
+        <div>
+          <p class="label">Fabrication</p>
+          <ul><li>3D printing</li><li>Fusion 360 <small>Beginner</small></li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="record-h">
+    <div class="wrap">
+      <header class="sec-head" data-node>
+        <h2 id="record-h">Experience</h2>
+      </header>
+      <div class="record">
+        <div>
+          <ul class="rows">
+            <li><span class="r-what">AI Software Developer</span><span class="r-where">OutboundHQ</span><span class="r-when">Apr 2026 to Sep 2026 · 6 mos<br>Jan 2027 to Apr 2027 · 4 mos</span></li>
+            <li><span class="r-what">Robotics Teacher</span><span class="r-where">ABA STEM&nbsp;<span class="bar" aria-hidden="true">|</span> Tirana</span><span class="r-when">Sep 2026 to Dec 2026 · 4 mos</span></li>
+            <li><span class="r-what">Volunteer Software Developer</span><span class="r-where"><a class="link" href="https://fluentfuture.ca/" rel="noopener">Fluent Future</a></span><span class="r-when">Jan 2026 to Mar 2026 · 3 mos</span></li>
+            <li><span class="r-what">Founder</span><span class="r-where"><a class="link" href="https://barrhavenrepair.com/" rel="noopener">Barrhaven Repair</a>&nbsp;<span class="bar" aria-hidden="true">|</span> 750+ customers&nbsp;<span class="bar" aria-hidden="true">|</span> 65+ 5 star reviews</span><span class="r-when">Apr 2025 to now · 1 yr 9 mos</span></li>
+            <li><span class="r-what">Substitute Teacher</span><span class="r-where">Ottawa Catholic School Board</span><span class="r-when">Jan 2025 to Sep 2026 · 1 yr 9 mos</span></li>
+            <li><span class="r-what">Sales Associate&nbsp;<span class="bar" aria-hidden="true">|</span> Technician</span><span class="r-where">Kunstadt Sports</span><span class="r-when">Aug 2024 to May 2026 · 1 yr 10 mos</span></li>
+            <li><span class="r-what">Landscaper</span><span class="r-where">Ottawa Interlock</span><span class="r-when">Jun 2024 to Aug 2024 · 3 mos</span></li>
+            <li><span class="r-what">Crew Member</span><span class="r-where">McDonald's</span><span class="r-when">Aug 2022 to Aug 2024 · 2 yr 1 mo</span></li>
+          </ul>
+          <div class="btns">
+            <a class="btn" href="./experience.html">Experience <span class="arr" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div>
+          <p class="label">Competitions</p>
+          <ul class="rows">
+            <li><span class="r-what">1st place</span><span class="r-where">ORC Robotics&nbsp;<span class="bar" aria-hidden="true">|</span> MeArm challenge</span><span class="r-when">2019</span></li>
+            <li><span class="r-what">2nd place</span><span class="r-where">ORC Robotics&nbsp;<span class="bar" aria-hidden="true">|</span> MeArm challenge</span><span class="r-when">2020</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="edu-h">
+    <div class="wrap">
+      <header class="sec-head" data-node>
+        <h2 id="edu-h">Education</h2>
+      </header>
+      <dl class="spec">
+        <div><dt>Degree</dt><dd>Bachelor of Computer Science&nbsp;<span class="bar" aria-hidden="true">|</span> AI stream</dd></div>
+        <div><dt>School</dt><dd><span class="xp-logo"><img src="./img/carleton-university.svg" alt="" width="38" height="47" decoding="async"></span><a class="link" href="https://carleton.ca/" rel="noopener">Carleton University</a></dd></div>
+        <div><dt>Started</dt><dd>September 2024</dd></div>
+        <div><dt>CGPA</dt><dd>10.07 / 12</dd></div>
+      </dl>
+      <p class="lang-note">Languages: English&nbsp;<span class="bar" aria-hidden="true">|</span> French&nbsp;<span class="bar" aria-hidden="true">|</span> Albanian (limited)</p>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="refs-h">
+    <div class="wrap">
+      <header class="sec-head" data-node>
+        <h2 id="refs-h">References</h2>
+      </header>
+      <p class="lede">References coming soon.</p>
+      <!-- archived refs
+      <ul class="refs">
+        <li>
+          <p class="ref-name">Marsela Salavaçi</p>
+          <p class="ref-role"><span class="ph">[role]</span></p>
+          <p class="ref-quote"><span class="ph">[reference]</span></p>
+        </li>
+      </ul>
+      -->
+    </div>
+  </section>
+
+</main>
+<!-- @footer -->
+</body>
+</html>
